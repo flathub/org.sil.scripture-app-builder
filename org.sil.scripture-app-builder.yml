@@ -35,8 +35,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ThomasDickey/xterm-snapshots.git
-        tag: xterm-412
-        commit: 5c75ead9a75d4b2e666ca06fa94503b5766ed93f
+        tag: xterm-414
+        commit: fe8ad111b0c8da7193a055341890a4703d49cd2f
         x-checker-data:
           type: anitya
           project-id: 5272
@@ -208,8 +208,8 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://sil-app-builders-linux-artifacts.s3.amazonaws.com/master/161/scripture-app-builder.tgz
-        sha256: aed55793dab3d5c9ae4ff68f7a08403487819d652a3460f95fe40ab11e96947f
+        url: https://sil-app-builders-linux-artifacts.s3.amazonaws.com/master/168/scripture-app-builder.tgz
+        sha256: 1351123690fbf12de1f50d346c6d9c649e23d04a14f801f2dd2449381fd0cb7e
         x-checker-data:
           type: json
           url: https://sil-app-builders-linux-artifacts.s3.amazonaws.com/latest/flatpak.json
